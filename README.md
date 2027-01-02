@@ -18,7 +18,7 @@ I make two free, open-source tools for people who play games. One plays a mobile
 
 <!-- releases:start -->
 
-- **UMA Auto+**: [Download v1.10.4](https://github.com/lhceist41/uma-auto-plus/releases/latest) · [Set it up](https://github.com/lhceist41/uma-auto-plus#instructions) · [Website](https://lhceist41.github.io/uma-auto-plus/)<br>Released 25 December 2026, 1,400+ downloads so far
+- **UMA Auto+**: [Download v1.10.4](https://github.com/lhceist41/uma-auto-plus/releases/latest) · [Set it up](https://github.com/lhceist41/uma-auto-plus#instructions) · [Website](https://lhceist41.github.io/uma-auto-plus/)<br>Released 25 December 2026, 1,500+ downloads so far
 - **GameShift**: [Download v3.10.0](https://github.com/lhceist41/GameShift/releases/latest) · [Set it up](https://github.com/lhceist41/GameShift#-quick-start)<br>Released 9 November 2026, 1,000+ downloads so far
 
 <!-- releases:end -->
